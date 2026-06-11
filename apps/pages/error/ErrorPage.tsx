@@ -1,6 +1,6 @@
 import { isRouteErrorResponse, useNavigate, useRouteError } from 'react-router-dom';
 import { Button } from '@/ui/atoms';
-import BAG_LOGO from '@assets/bag_logo.svg';
+import BAC_LOGO from '@assets/bacLogo.svg';
 
 const ErrorResponse = (is404: boolean) => ({
   statusCode: is404 ? '404' : '500',
@@ -20,7 +20,7 @@ export default function ErrorPage() {
   return (
     <div className="min-h-screen bg-white flex flex-col items-center justify-center px-4">
       <div className="flex flex-col items-center gap-6 max-w-md w-full text-center">
-        <img src={BAG_LOGO} alt="Benefits Access Center" className="h-10" />
+        <img src={BAC_LOGO} alt="Benefits Access Center" className="h-10" />
 
         <div className="flex flex-col gap-2">
           <span className="text-8xl font-bold text-primary/10 leading-none">{statusCode}</span>

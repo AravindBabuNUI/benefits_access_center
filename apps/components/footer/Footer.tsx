@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import footer_bag_logo from "@assets/bag_logo.svg";
+import footer_bac_logo from "@assets/bacLogo.svg";
 import { FOOTER_LINKS } from "@/constants/footerLinks";
 
 const Footer = () => {
@@ -7,7 +7,7 @@ const Footer = () => {
     <footer className="w-full flex flex-col items-center py-10 px-4 space-y-5.5">
 
       <div className="flex justify-center w-full">
-        <img src={footer_bag_logo} alt="Benefits Access Center" className="h-8 md:h-10 w-auto" />
+        <img src={footer_bac_logo} alt="Benefits Access Center" className="h-8 md:h-10 w-auto" />
       </div>
       
       <nav aria-label="Footer navigation">

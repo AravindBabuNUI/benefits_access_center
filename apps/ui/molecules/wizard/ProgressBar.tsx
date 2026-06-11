@@ -1,12 +1,12 @@
 import type { ProgressBarProps } from "./types";
-import BAG_LOGO from "@assets/bag_logo.svg";
+import BAC_LOGO from "@assets/bacLogo.svg";
 import CASH from "@assets/cash.webp";
 
 const ProgressBar = ({ currentStep, labels }: ProgressBarProps) => {
   return (
     <div className="w-full bg-white rounded-[11px] p-3 shadow-card">
       <div className="flex flex-col items-center">
-        <img className="h-6 md:h-9 mb-4" src={BAG_LOGO} alt="Benefits Access Center Logo" />
+        <img className="h-6 md:h-9 mb-4" src={BAC_LOGO} alt="Benefits Access Center Logo" />
         <img
           src={CASH}
           alt="Money pile"
